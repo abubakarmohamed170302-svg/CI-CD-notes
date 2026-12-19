@@ -42,3 +42,7 @@ If the build passes but deployment is skipped, check ENABLE_PAGES and Pages conf
 - [ ] Record actual screenshots and a short troubleshooting note.
 
 Local code is verified, but public Pages enablement and hosted deployment are intentionally pending. The course may accept another CD target; this implementation meets the official hub's static-site update example.
+
+## Verified result
+
+[GitHub Actions CD execution](https://github.com/abubakarmohamed170302-svg/CI-CD-notes/actions/runs/50471027784) passed the automated test and static-site build. The Pages deployment job was skipped because `ENABLE_PAGES` was not set to `true`; public deployment is not yet verified.
