@@ -35,14 +35,18 @@ If the build passes but deployment is skipped, check ENABLE_PAGES and Pages conf
 
 ## Real evidence checklist
 
-- [ ] CI workflow is green.
-- [ ] Build and upload step is successful.
-- [ ] Deploy job is green.
-- [ ] Public URL returns the expected site.
+- [x] CI workflow is green.
+- [x] Build and upload step is successful.
+- [x] Deploy job is green.
+- [x] Public URL returns the expected site.
 - [ ] Record actual screenshots and a short troubleshooting note.
 
-Local code is verified, but public Pages enablement and hosted deployment are intentionally pending. The course may accept another CD target; this implementation meets the official hub's static-site update example.
+Local code, hosted build and public deployment are verified. Screenshots remain optional additional evidence; the linked workflow run is the primary record. The course may accept another CD target; this self-contained implementation follows the official hub's static-site update example.
 
 ## Verified result
 
-[GitHub Actions CD execution](https://github.com/abubakarmohamed170302-svg/CI-CD-notes/actions/runs/50471027784) passed the automated test and static-site build. The Pages deployment job was skipped because `ENABLE_PAGES` was not set to `true`; public deployment is not yet verified.
+[GitHub Actions CD execution](https://github.com/abubakarmohamed170302-svg/CI-CD-notes/actions/runs/50471027784) passed the automated test and static-site build. The initial Pages deployment job was skipped because `ENABLE_PAGES` was not yet set to `true`.
+
+On 19 December 2026, Pages was enabled and a [manual deployment run](https://github.com/abubakarmohamed170302-svg/CI-CD-notes/actions/runs/50487969875) completed successfully: tests, static-site build, artifact upload, Pages deployment and HTTP verification. The HTTP smoke check confirmed the live HTML contained `DevOps Delivery Lab`.
+
+**Live site:** [DevOps Delivery Lab](https://abubakarmohamed170302-svg.github.io/CI-CD-notes/).
