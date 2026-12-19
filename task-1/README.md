@@ -23,7 +23,7 @@ Review Actions -> CI - test static-site builder. Inspect the latest run and matr
 
 ## Evidence
 
-Record local test output and genuine GitHub Actions run status. Do not include secret information. Local tests were run successfully; hosted-run verification is pending unless a successful run is recorded separately.
+Record local test output and genuine GitHub Actions run status. Do not include secret information. Local tests and the hosted CI run passed. See the linked run below for the actual hosted job results.
 
 ## Verified result
 
