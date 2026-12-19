@@ -1,0 +1,11 @@
+name: Check Python
+description: Run syntax checks and unit tests
+runs:
+  using: composite
+  steps:
+    - name: Check syntax
+      run: python -m compileall -q app tests
+      shell: bash
+    - name: Unit tests
+      run: python -m unittest discover -s tests -v
+      shell: bash
