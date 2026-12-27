@@ -6,6 +6,10 @@ The notes explain the fundamentals of GitHub Actions, YAML, workflows, reusable 
 
 ---
 
+## New to CI/CD?
+
+Start with the [beginner learning guide](./START-HERE.md): plain-English explanations, worked examples, a guided walkthrough of the existing projects, troubleshooting, chapter order and self-check questions. Then use the detailed chapters below at your own pace.
+
 ## Repository Contents
 
 | Chapter | Topics |
